@@ -1,0 +1,348 @@
+PRODUCT BACKLOG 
+Dynamic Rules Engine – Reseller Commission Management – TOPNET 
+Final Year Internship (PFE) – 2026 
+1. Project Context 
+This backlog covers the design and development of a dynamic rules engine to automate the management of 
+commission tiers and reseller incentives at TOPNET. The solution will be built with Django (Python) and 
+MySQL, using Django Templates and Django Admin for the frontend. 
+ 
+2. Epics Overview 
+ID 
+Epic 
+Description 
+Stories 
+Total SP 
+SPRINT-01 
+Authentication & User 
+Management 
+Secure login, role 
+management, user 
+account administration 
+5 
+23 
+SPRINT-02 
+Commission Tier 
+Management 
+Create, edit, activate, 
+and list commission 
+tiers 
+5 
+32 
+SPRINT-03 
+Rules Engine 
+Define, version, and 
+manage calculation 
+rules with activation 
+ratios 
+5 
+40 
+SPRINT-04 
+Reseller Incentive 
+Calculation 
+Automatic and manual 
+calculation, validation, 
+and rejection of 
+incentives 
+5 
+41 
+SPRINT-05 
+Audit & Traceability 
+Full logging of user 
+actions, data changes, 
+and calculation 
+operations 
+5 
+34 
+SPRINT-06 
+Dashboards & Reporting 
+Dashboards, reports, 
+and commission 
+tracking views 
+5 
+25 
+ 
+ 
+ 
+
+3. Detailed Backlog (User Stories) 
+ID 
+Title 
+User Story 
+Priority 
+Story Points 
+Sprint 1: Authentication & User Management 
+US-01 
+Secure Login 
+As a user, I want to log in with a username and 
+password so I can access the platform securely. 
+High 
+5 
+US-02 
+Secure Logout 
+As a user, I want to log out so I can protect my 
+account from unauthorized access. 
+High 
+2 
+US-03 
+Role Management 
+(Admin, Business, 
+Read-Only) 
+As an admin, I want to create users with distinct 
+roles so access is properly controlled. 
+High 
+8 
+US-04 
+Password Reset 
+via Email 
+As a user, I want to reset my password via email 
+so I can regain access if locked out. 
+Normal 
+5 
+US-05 
+User Profile 
+Management 
+As a user, I want to view and update my profile 
+information. 
+Low 
+3 
+Sprint 2: Commission Tier Management 
+US-06 
+Create a 
+Commission Tier 
+As a business user, I want to create a commission 
+tier with thresholds and rates so I can define how 
+incentives are structured. 
+High 
+8 
+US-07 
+Edit an Existing 
+Tier 
+As a business user, I want to edit a commission 
+tier and have changes recorded for traceability. 
+High 
+5 
+US-08 
+Activate / 
+Deactivate a Tier 
+As a business user, I want to enable or disable a 
+tier without deleting it. 
+High 
+3 
+US-09 
+Delete a Tier 
+As an Business User, I want to permanently delete 
+an unused tier. 
+Normal 
+3 
+US-10 
+List and Filter 
+Tiers 
+As a viewer, I want to browse all commission tiers 
+with filters so I can find what I need quickly. 
+High 
+5 
+US-11 
+Manage Resellers 
+As a business user, I want to create and manage 
+reseller profiles so that the system can track their 
+commissions. 
+High 
+8 
+Sprint 3: Rules Engine 
+US-12 
+Define a 
+Calculation Rule 
+ 
+As a business user, I want to create a calculation 
+rule linked to a tier so I can automate commission 
+logic. 
+High 
+11 
+ 
+US-13 
+Insert Reseller 
+Performance Data 
+As a business user, I want to insert performance 
+data for resellers so that the rules engine can 
+calculate commissions based on their activity. 
+High 
+7 
+US-14 
+Configure 
+Activation Ratio 
+Thresholds 
+As a business user, I want to set ratio thresholds 
+that trigger a rule's application. 
+High 
+8 
+US-15 
+Activate / 
+Deactivate a Rule 
+As a business user, I want to toggle a rule on or 
+off without deleting it. 
+High 
+3 
+US-16 
+Version Control 
+for Rules 
+As a business user, I want every modification to a 
+rule to create a new version so changes are fully 
+traceable. 
+Normal 
+8 
+US-17 
+Duplicate an 
+Existing Rule 
+As a business user, I want to duplicate a rule so I 
+can create variations quickly. 
+Low 
+3 
+
+Sprint 4: Reseller Incentive Calculation 
+US-18 
+Trigger Automatic 
+Commission 
+Calculation 
+As a business user, I want commissions to be 
+calculated automatically based on active rules so 
+that manual processing is eliminated. 
+High 
+11 
+US-19 
+Run Manual 
+Calculation for a 
+Specific Reseller 
+As a business user, I want to manually trigger a 
+commission calculation for a given reseller. 
+High 
+8 
+US-20 
+Generate Reseller 
+Invoice 
+As a business user, I want the system to generate 
+an invoice for reseller commissions after validation 
+so that payments can be processed and tracked. 
+High 
+7 
+US-21 
+Validate 
+Calculated 
+Commissions 
+As a business user, I want to validate calculated 
+commissions before they are finalized. 
+High 
+5 
+US-22 
+Reject a 
+Calculation with 
+Comments 
+As a business user, I want to reject a calculation 
+and provide a reason. 
+Normal 
+5 
+US-23 
+Recalculate After 
+an Error 
+As a business user, I want to re-run a failed or 
+erroneous calculation. 
+Normal 
+5 
+Sprint 5: Audit & Traceability 
+US-24 
+Log Rule and Tier 
+Modifications 
+As an admin, I want to view a list of all changes 
+made to rules or tiers so that all modifications are 
+traceable. 
+High 
+8 
+US-25 
+Log Calculation 
+and Validation 
+Operations 
+As an admin, I want to view a list of all calculation, 
+validation, and rejection operations so that system 
+decisions are traceable. 
+High 
+8 
+US-26 
+Log User Actions 
+(Login, Access) 
+As an admin, I want to view a list of all login, 
+logout, and sensitive user actions so that system 
+access is traceable. 
+High 
+5 
+US-27 
+View Audit Logs 
+As an admin, I want to view and filter a list of audit 
+logs so that I can investigate system activity. 
+High 
+8 
+US-28 
+Export Audit Logs 
+As an admin, I want to export filtered audit logs to 
+CSV or Excel. 
+Normal 
+5 
+Sprint 6: Dashboards & Reporting 
+US-29 
+Main Dashboard 
+As a viewer, I want a homepage summary of key 
+commission KPIs. 
+High 
+6 
+US-30 
+Commission 
+Tracking View per 
+Reseller 
+As a business user, I want to track commissions 
+for each reseller. 
+High 
+6 
+US-31 
+Monthly Summary 
+Report 
+As a business user, I want to generate a monthly 
+commission report. 
+Normal 
+5 
+US-32 
+Tier Comparison 
+View 
+As a business user, I want to compare the impact 
+of different commission tiers. 
+Low 
+4 
+US-33 
+Business Alerts & 
+Notifications 
+As a business user, I want to receive alerts when 
+anomalies or thresholds are exceeded. 
+Low 
+4 
+ 
+ 
+ 
+
+4. Technology Stack 
+Component 
+Technology 
+Backend 
+Python / Django 
+Database 
+MySQL 
+Frontend 
+Django Templates, Django Admin, Bootstrap 
+Authentication 
+Django Auth, Secure Sessions 
+Audit Logging 
+Django Middleware, django-simple-history or custom model 
+Reporting 
+Django-based dashboards, CSV / PDF export 
+Access Control 
+Django Groups & Permissions 
+Testing 
+pytest-django, Django TestCase 
+Product Backlog – Final Year Internship (PFE) – TOPNET – 2026 
+
